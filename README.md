@@ -2,7 +2,7 @@
 
 A 3-axis gantry robot built with **VEX IQ** that plays chess against a human on a real board. You move a white piece, tap the button, and the robot finds your move with a touch probe, works out its reply with a chess engine running on the VEX Brain, then picks up and moves its own piece.
 
-**Team project, University of Waterloo Mechatronics Engineering (Fall 2026)**
+**MTE 100 final project, University of Waterloo Mechatronics Engineering (Fall 2026)**
 Andrey Kovalskiy · Emilien Lavallee · John Gao · Rux Zhang
 
 [![Chess robot demo](media/demo-preview.gif)](media/demo.mp4)
