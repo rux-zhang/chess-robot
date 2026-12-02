@@ -57,7 +57,8 @@ All code lives in [`src/main.cpp`](src/main.cpp) (VEXcode IQ, C++).
 
 - The human always plays White; the robot plays Black.
 - Captured pieces, castling, en passant and promotion aren't handled automatically by the gantry.
-- The scan only checks squares where a piece could legally have gone, so a misplaced piece can confuse it.
+- Illegal moves are caught: if the move you play isn't legal, the robot doesn't respond and shows "Illegal move" on the Brain screen.
+- The scan only probes squares where a piece could have moved, so a piece knocked onto an unrelated square won't be noticed.
 
 ## Credits
 
