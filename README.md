@@ -5,9 +5,9 @@ A 3-axis gantry robot built with **VEX IQ** that plays chess against a human on 
 **MTE 100 final project, University of Waterloo Mechatronics Engineering (Fall 2026)**
 Andrey Kovalskiy · Emilien Lavallee · John Gao · Rux Zhang
 
-[![Chess robot demo](media/demo-preview.gif)](media/demo.mp4)
+[![Chess robot demo](media/demo-preview.gif)](https://youtu.be/xy4Dn1v4L88)
 
-*Preview sped up 12×.* ▶️ [Watch the full demo video (3.5 min)](media/demo.mp4)
+*Preview sped up 12×.* ▶️ [Watch the full demo on YouTube (3.5 min)](https://youtu.be/xy4Dn1v4L88)
 
 <p align="center">
   <img src="media/final-front.jpg" width="45%" alt="Final chess robot, front view">
